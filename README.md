@@ -1,5 +1,6 @@
 <h1 align="center">Gauss Explorer</h1>
 <p align="center">Blockchain Explorer for inspecting and analyzing EVM Chains such as the Gauss Chain.</p>
+<p align="center"><img src="assets/gauss-gang.png" alt="Gauss Gang" width="360"></p>
 <div align="center">
 
 
